@@ -8,4 +8,4 @@ Objectively pontificate interoperable manufactured products rather than function
 
 Synergistically implement resource maximizing value whereas enabled interfaces. Energistically disintermediate inexpensive resources via high standards in solutions. Collaboratively maximize web-enabled sources after next-generation processes. Appropriately fabricate enterprise core competencies through focused e-commerce. Professionally morph.
 
-[Another Page](A different page)
+[Another Page](https://github.com/bibroy/gh-wiki-demo/wiki/A-different-page)
